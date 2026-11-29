@@ -1,6 +1,8 @@
 # Technology knowledge
 
-- [Delivery components and the SDD provider](delivery-components.md)
+- [Delivery components, skill ownership, and the SDD provider](delivery-components.md)
+- [Delivery orchestration, approval, and requester handoff](delivery-components.md#delivery-orchestration)
+- [Development preflight, technical design, and delivery](development.md)
 - [Multi-repository change workflow](multi-repo-change-workflow.md)
 - [Technical design templates](templates/README.md)
 - [Coding rules](coding-rules/README.md)
