@@ -1,0 +1,10 @@
+# Repository inventory
+
+Paths are relative to the primary control checkout. The control repository owns this inventory. Change-specific mappings belong in each OpenSpec change design.
+
+| Repository | Responsibility | Primary checkout | Source | Default branch | Integration | Status |
+| --- | --- | --- | --- | --- | --- | --- |
+| OpenSpec | Initial SDD framework | `repositories/OpenSpec/` | `git@github.com:bobqian1007/OpenSpec.git` | `main` | clone | Available |
+| aicoding-workspace-skill | AI coding workspace creator skill | `repositories/aicoding-workspace-skill/` | `git@github.com:bobqian1007/aicoding-workspace-skill.git` | `main` | clone | Available |
+
+Keep primary checkouts on their default branches for analysis and as worktree origins. See the [multi-repository change workflow](../knowledge/technology/multi-repo-change-workflow.md) for the review and mapping required before creating development worktrees.

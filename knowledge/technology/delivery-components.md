@@ -1,0 +1,16 @@
+# Delivery components
+
+| Component | Current decision |
+| --- | --- |
+| AI coding workspace | The control workspace holds shared knowledge, OpenSpec artifacts, repository inventory, and cross-repository coordination. The workspace creator skill provides the initial setup. |
+| SDD framework | OpenSpec is the first provider. See the [repository inventory](../../repositories/index.md) for its source checkout. |
+| Development skill (`develop_skill`) | Planned. Responsibility and inputs and outputs are 待补充. |
+| Verification skill (`verification_skill`) | Planned. Responsibility and inputs and outputs are 待补充. |
+| SDD execution automator | Planned. Responsibility and integration points are 待补充. |
+| Operations skill | Planned for a later milestone. Scope is 待补充. |
+
+## SDD provider
+
+The workspace uses `openspec --version` to detect OpenSpec, `openspec init . --tools codex` to initialize it, Codex skill discovery for generated workflows, and `openspec update` to refresh those workflows. Verification checks the CLI, configuration, durable artifacts, and generated skills. Global installation requires approval.
+
+When another provider is introduced, define how it is detected, installed, initialized, discovered, updated, and verified. These are workspace lifecycle expectations. The plugin interface and how the automator invokes a provider are 待补充.

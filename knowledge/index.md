@@ -1,0 +1,7 @@
+# ai_e2e_deliver knowledge index
+
+- [Business](business/index.md) covers purpose, actors, and delivery scope.
+- [Product](product/index.md) covers available and planned capabilities.
+- [Technology](technology/index.md) covers implementation sources and engineering workflow.
+
+Choose a dimension, search it for the relevant terms, and cite the source documents. Knowledge ownership and review cadence are 待补充.
