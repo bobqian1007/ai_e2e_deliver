@@ -1,6 +1,6 @@
 # ai_e2e_deliver workspace
 
-This control workspace is the starting point for a plugin-based AI software delivery solution. The current scope covers workspace setup and spec-driven development (SDD) with OpenSpec. Development, verification, and SDD execution automation are planned. An operations skill is a later addition. The intended users are engineers coordinating AI-assisted delivery. See [the product index](knowledge/product/index.md) for the current scope and open decisions.
+This control workspace is the starting point for a plugin-based AI software delivery solution. The current scope covers workspace setup, spec-driven development (SDD) with OpenSpec, development, and change verification. SDD execution automation is planned. An operations skill is a later addition. The intended users are engineers coordinating AI-assisted delivery. See [the product index](knowledge/product/index.md) for the current scope and open decisions.
 
 ## Workspace map
 

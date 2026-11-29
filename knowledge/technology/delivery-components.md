@@ -5,7 +5,7 @@
 | AI coding workspace | The control workspace holds shared knowledge, OpenSpec artifacts, repository inventory, and cross-repository coordination. The workspace creator skill provides the initial setup. |
 | SDD framework | OpenSpec is the first provider. See the [repository inventory](../../repositories/index.md) for its source checkout. |
 | Development skill (`develop-skill`) | Takes a requirement or OpenSpec change through technical design review, child worktrees, TDD, and verified dev/test delivery. The `develop-driven` schema tracks `tech-design.md` for review. |
-| Verification skill (`verification_skill`) | Planned. Responsibility and inputs and outputs are 待补充. |
+| [Verification skill](../../.agents/skills/verification-skill/SKILL.md) | Initializes per-change artifacts, checks readiness, and coordinates [deterministic testing and comparative evaluation](verification.md). |
 | SDD execution automator | Planned. Responsibility and integration points are 待补充. |
 | Operations skill | Planned for a later milestone. Scope is 待补充. |
 
