@@ -2,6 +2,8 @@
 
 The control repository owns shared knowledge, OpenSpec history, and cross-repository coordination. Child primary checkouts are read-only analysis sources and origins for change worktrees. Resolve their paths from the primary control checkout using the [repository inventory](../../repositories/index.md).
 
+When using `develop-skill`, run its preflight before planning and in the new control worktree before drafting artifacts. [Development preflight](development.md#workspace-preflight)
+
 1. Choose a change ID and record the control base branch and exact commit. Check that the change branch and worktree path are available, then create the dedicated control branch and worktree using the conventions in [AGENTS.md](../../AGENTS.md).
 2. In the control worktree, use OpenSpec to review requirements, inspect primary child checkouts, assess impact, and document the proposal, specifications, technical design, acceptance criteria, and tasks. Use [the verification skills](verification.md) to draft test cases once requirements are ready and prepare execution after technical design.
 3. Review the design and confirm which child repositories need changes and why. Create child development worktrees only after this review and only for the approved repositories.

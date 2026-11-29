@@ -11,5 +11,8 @@ Paths are relative to the primary control checkout. The control repository owns 
 | verification-skill | Verification routing, artifact initialization, and environment checks | `repositories/verification-skill/` | `git@github.com:bobqian1007/verification-skill.git` | `main` | clone | Available |
 | testing-skill | Deterministic and regression testing | `repositories/testing-skill/` | `git@github.com:bobqian1007/testing-skill.git` | `main` | clone | Available |
 | evaluation-skill | Agent and algorithm regression evaluation | `repositories/evaluation-skill/` | `git@github.com:bobqian1007/evaluation-skill.git` | `main` | clone | Available |
+| ai-e2e-skill | 待补充 | `repositories/ai-e2e-skill/` | 待补充 | 待补充 (local branch `main`) | Local Git scaffold | Initial commit and skill entry point pending |
 
 Keep primary checkouts on their default branches for analysis and as worktree origins. See the [multi-repository change workflow](../knowledge/technology/multi-repo-change-workflow.md) for the review and mapping required before creating development worktrees.
+
+Each available skill repository owns its canonical `SKILL.md`. The control repository holds the Codex entry points for development, notification, verification, testing, and evaluation. [Skill ownership and discovery](../knowledge/technology/delivery-components.md#skill-ownership-and-discovery)
