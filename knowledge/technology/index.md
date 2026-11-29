@@ -4,6 +4,7 @@
 - [Multi-repository change workflow](multi-repo-change-workflow.md)
 - [Technical design templates](templates/README.md)
 - [Coding rules](coding-rules/README.md)
+- [User notification contact methods](user-notify/) for decisions that block delivery
 - [Primary repository inventory](../../repositories/index.md)
 
 Plugin packaging, runtime integration, and operational architecture are 待补充.
