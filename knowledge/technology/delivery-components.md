@@ -16,6 +16,12 @@ The control repository tracks Codex entry points for orchestration, development,
 
 The workspace creator's source is `repositories/aicoding-workspace-skill/SKILL.md`. The generator is `scripts/create_workspace.py` in that checkout, and `references/workspace-contract.md` and `references/sdd-contract.md` describe the workspace layout and provider lifecycle.
 
+## Skill operations
+
+The workspace-owned delivery, workspace creation, verification, testing, evaluation, and requester notification skills expose agent entry points in their canonical `SKILL.md` files. An explicit `init` sets up owned prerequisites or artifacts and reports the result. An explicit `check` inspects readiness and reports blockers. Each skill declares the operations it supports and its default.
+
+Invoke `run` once to continue through the applicable workflow stages. For change-scoped operations, resolve the owning control worktree and current artifacts through OpenSpec. Preserve existing state on resume. The normal-mode approval gate applies to direct or delegated execution. Verification owns change-scoped test and evaluation initialization. Workspace Creator uses `init` as its default workflow.
+
 ## Delivery orchestration
 
 Start with the [AI E2E delivery skill entry point](../../.agents/skills/ai-e2e-skill/SKILL.md). The child package owns `scripts/workspace.py` for workspace discovery and directory initialization, plus setup and handoff instructions in `references/`. Setup resolves the required skills and the local OpenSpec planning root and provisions missing workflow assets while preserving existing files. The orchestrator uses the OpenSpec CLI for artifact dependencies and paths, then delegates implementation and execution to the development and verification skills. [Archived design](../../openspec/changes/archive/2026-11-29-add-ai-e2e-skill/design.md)
