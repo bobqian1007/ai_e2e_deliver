@@ -25,4 +25,9 @@ Check strict OpenSpec validation, skill frontmatter and local references, fresh 
 
 Use `knowledge/develop/tech-design.md` as the workspace template override and discover project Markdown recursively under `knowledge/develop/coding-rules/`. If no new template exists, use the legacy override before the OpenSpec default. If the new rules folder contains no project rule files, use the legacy rules directory. Keep the produced OpenSpec document at the resolved artifact path. Align the control and bundled schemas, Develop preflight and instructions, and the delivery bootstrap.
 
-Add `develop-skill` from `main` at `3743b2765671620f3068f48984d7b4f286ff7fd4`, on `codex/configure-skill-materials` at `repositories/develop-skill/` within this control worktree. The existing AI E2E skill worktree includes development bootstrap and schema changes.
+The follow-up uses control branch `sdd/configure-develop-materials` from `main` at `4205ee6`. The child worktrees below are relative to this control worktree and both use `codex/configure-develop-materials`.
+
+| Child worktree | Main base | Responsibility |
+| --- | --- | --- |
+| `repositories/develop-skill/` | `3743b2765671620f3068f48984d7b4f286ff7fd4` | Development material lookup and preflight |
+| `repositories/ai-e2e-skill/` | `b4b585804bb55c7c717e41e46528cdb9c0cc0586` | Development guide bootstrap and bundled schema |
