@@ -18,3 +18,9 @@
 | Testing or Evaluation is triggered directly | Both reference the same source lookup and continue to use Verification's existing readiness and approval checks. |
 
 These checks cover bootstrap and the documented lookup instructions. No hosted integrations, service tests, or traffic replay were exercised.
+
+## Development materials follow-up
+
+- The preflight regression check initially selected the old layout with both layouts populated. It passed after the update and selected the new template and nested project rules.
+- Preflight also passed with the old rules and template when no new override files existed. A blank preferred template produced a specific readability error. Without either override, preflight used the OpenSpec template.
+- Bootstrap created a missing development guide and preserved an existing guide. The earlier verification index checks still passed. Both skill files and the matched control and bundled schema passed validation.
