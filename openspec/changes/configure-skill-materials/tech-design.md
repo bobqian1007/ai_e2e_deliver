@@ -20,3 +20,9 @@ Child worktrees are under this control worktree's `repositories/` directory and 
 ## Verification and rollout
 
 Check strict OpenSpec validation, skill frontmatter and local references, fresh initialization, existing custom-file preservation, and lookup walkthroughs for component overrides, fallback, and inaccessible sources. Roll out the contract and canonical instructions together. Earlier workspaces use their existing verification notes until an index is configured. Revert the instruction changes to restore the original lookup path.
+
+## Development materials follow-up
+
+Use `knowledge/develop/tech-design.md` as the workspace template override and discover project Markdown recursively under `knowledge/develop/coding-rules/`. If no new template exists, use the legacy override before the OpenSpec default. If the new rules folder contains no project rule files, use the legacy rules directory. Keep the produced OpenSpec document at the resolved artifact path. Align the control and bundled schemas, Develop preflight and instructions, and the delivery bootstrap.
+
+Add `develop-skill` from `main` at `3743b2765671620f3068f48984d7b4f286ff7fd4`, on `codex/configure-skill-materials` at `repositories/develop-skill/` within this control worktree. The existing AI E2E skill worktree includes development bootstrap and schema changes.
