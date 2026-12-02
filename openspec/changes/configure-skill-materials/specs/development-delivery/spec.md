@@ -6,7 +6,7 @@ The development skill and OpenSpec technical design guidance SHALL use developme
 
 #### Scenario: Workspace development material is configured
 
-- **WHEN** the worktree has `knowledge/develop/tech-design.md` and project rules under `knowledge/develop/coding-rules/`
+- **WHEN** the worktree has `knowledge/technology/develop/tech-design.md` and project rules under `knowledge/technology/develop/coding-rules/`
 - **THEN** the skill uses that template and applicable nested project rules while writing the technical design to the OpenSpec artifact path
 
 #### Scenario: A workspace still uses the legacy layout

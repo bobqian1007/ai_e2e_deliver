@@ -10,7 +10,7 @@ Run the preflight from the control checkout or worktree before planning and agai
 python3 repositories/develop-skill/scripts/check_environment.py
 ```
 
-From a linked control worktree, use the script's absolute path in the primary checkout. The script checks the workspace files, OpenSpec's resolved planning root, the schema and apply gate, readable coding rules and the technical design template. The [development materials guide](../develop/index.md) documents where it finds them. Without a change ID, it probes the configured schema in a temporary directory.
+From a linked control worktree, use the script's absolute path in the primary checkout. The script checks the workspace files, OpenSpec's resolved planning root, the schema and apply gate, readable coding rules and the technical design template. The [development materials guide](develop/index.md) documents where it finds them. Without a change ID, it probes the configured schema in a temporary directory.
 
 ## Review, implementation, and delivery
 

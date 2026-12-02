@@ -23,7 +23,7 @@ Check strict OpenSpec validation, skill frontmatter and local references, fresh 
 
 ## Development materials follow-up
 
-Use `knowledge/develop/tech-design.md` as the workspace template override and discover project Markdown recursively under `knowledge/develop/coding-rules/`. If no new template exists, use the legacy override before the OpenSpec default. If the new rules folder contains no project rule files, use the legacy rules directory. Keep the produced OpenSpec document at the resolved artifact path. Align the control and bundled schemas, Develop preflight and instructions, and the delivery bootstrap.
+Use `knowledge/technology/develop/tech-design.md` as the workspace template override and discover project Markdown recursively under `knowledge/technology/develop/coding-rules/`. If no new template exists, use the legacy override before the OpenSpec default. If the new rules folder contains no project rule files, use the legacy rules directory. Keep the produced OpenSpec document at the resolved artifact path. Align the control and bundled schemas, Develop preflight and instructions, and the delivery bootstrap.
 
 The follow-up uses control branch `sdd/configure-develop-materials` from `main` at `4205ee6`. The child worktrees below are relative to this control worktree and both use `codex/configure-develop-materials`.
 

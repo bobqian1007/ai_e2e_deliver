@@ -10,7 +10,7 @@ The delivery skills need a predictable way to find each organization's existing 
 - Teach the canonical verification, testing, and evaluation skills to use the same discovery order for direct and delegated calls.
 - Make delivery setup seed missing starter indexes and preserve the organization's existing files.
 
-- Put the development template and coding rules under `knowledge/develop/` with support for existing paths.
+- Put the development template and coding rules under `knowledge/technology/develop/` with support for existing paths.
 
 ## Capabilities
 
