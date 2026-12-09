@@ -1,5 +1,9 @@
 # Technology knowledge
 
+Document how the solution is built and operated. Record architecture, data and database designs, UML diagrams, infrastructure, and engineering conventions such as coding rules and logging. Link to the maintained source when the design or standard lives outside this workspace.
+
+Record technical goals such as system latency and reliability. Cite the owning source and capture the target, measurement conditions, and observed result when available. Link to the related [Product goal](../product/index.md#product-goals-and-feedback) when it explains the target. Component-specific targets are 待补充.
+
 - [Delivery components, skill ownership, and the SDD provider](delivery-components.md)
 - [Delivery orchestration, approval, and requester handoff](delivery-components.md#delivery-orchestration)
 - [Development preflight, technical design, and delivery](development.md)

@@ -8,11 +8,12 @@
 | [Development skill](development.md) | Checks workspace readiness and takes a requirement or change through technical design review, child worktrees, TDD, and verified dev or test delivery. |
 | [Verification skill](../../.agents/skills/verification-skill/SKILL.md) | Initializes per-change artifacts, checks readiness, and coordinates [deterministic testing and comparative evaluation](verification.md). |
 | [Delivery orchestration](#delivery-orchestration) | Initializes delivery prerequisites and coordinates OpenSpec, development, verification, and requester handoff. |
+| [Knowledge skill](../../.agents/skills/knowledge-skill/SKILL.md) | Checks and improves the workspace knowledge base across business, product, and technology. |
 | Operations skill | Planned for a later milestone. Scope is 待补充. |
 
 ## Skill ownership and discovery
 
-The control repository tracks Codex entry points for orchestration, development, notification, verification, testing, and evaluation in `.agents/skills/`. Each entry point locates the primary control checkout through Git's common directory and reads the canonical skill from its child checkout. The owning control worktree supplies the OpenSpec change and knowledge files. Use the [repository inventory](../../repositories/index.md) to locate missing child checkouts.
+The control repository tracks Codex entry points for orchestration, development, notification, verification, testing, evaluation, and knowledge maintenance in `.agents/skills/`. Each entry point locates the primary control checkout through Git's common directory and reads the canonical skill from its child checkout. The owning control worktree supplies the OpenSpec change and knowledge files. Use the [repository inventory](../../repositories/index.md) to locate missing child checkouts.
 
 The workspace creator's source is `repositories/aicoding-workspace-skill/SKILL.md`. The generator is `scripts/create_workspace.py` in that checkout, and `references/workspace-contract.md` and `references/sdd-contract.md` describe the workspace layout and provider lifecycle.
 

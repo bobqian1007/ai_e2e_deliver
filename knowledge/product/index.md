@@ -1,13 +1,24 @@
 # Product knowledge
 
-The workspace supports AI-assisted software delivery across child repositories. Engineers coordinate requirements, review, implementation, and verification through OpenSpec changes in the control repository.
+Document each app, platform, or exposed interface with its consumers, capabilities, and known release phase or version. A platform can serve other systems through APIs, events, or files. Link the maintained contract when there is one.
 
-| Capability | Behavior | Sources |
+## Product goals and feedback
+
+Record the outcome each offering aims to achieve for its consumers. Cite user comments, reviews, ratings, or research where they inform a goal or show progress. Product goals and feedback sources for this workspace are 待补充.
+
+## Surfaces and consumers
+
+| Surface | Consumers | Capabilities and evidence |
 | --- | --- | --- |
-| Workspace setup and SDD | Bootstrap indexed knowledge, a child repository inventory, and workspace skill discovery. Use OpenSpec for proposals, specifications, design, tasks, and change history. | [Delivery components](../technology/delivery-components.md) |
-| Delivery orchestration | Coordinate setup, design, development, verification, and requester handoff. A bounded simple request can proceed after an agent review when authorized. Normal requests require explicit requester approval of the design and verification package before implementation or test execution. | [Orchestration requirements](../../openspec/specs/sdd-delivery-orchestration/spec.md) · [Archived technical design](../../openspec/changes/archive/2026-11-29-add-ai-e2e-skill/tech-design.md) · [Orchestration workflow](../technology/delivery-components.md#delivery-orchestration) |
-| Development delivery | Review `tech-design.md` and the affected repository set before implementation. Use test-first changes in the approved child worktrees and capture release and smoke-check evidence for an authorized dev or test target. | [Development requirements](../../openspec/specs/development-delivery/spec.md) · [Archived development change](../../openspec/changes/archive/2026-11-29-add-develop-skill/design.md) |
-| Change verification | Route deterministic behavior to testing and agent or algorithm changes to comparative evaluation. Draft regression cases from requirements, prepare execution after technical design, and record the verdict and evidence. Mixed changes use both workflows. | [Verification requirements](../../openspec/specs/change-verification/spec.md) · [Archived verification change](../../openspec/changes/archive/2026-11-29-add-verification-skills/design.md) · [Verification guide](../technology/verification.md) |
-| Requester notification | Ask the requester for a blocking decision through an authorized, configured external route. Use the active task when external delivery is unavailable or unauthorized. | [Notification skill entry point](../../.agents/skills/user-notify-skill/SKILL.md) · [Delivery components](../technology/delivery-components.md) |
+| Control workspace | Engineers coordinating changes across repositories | Workspace setup, indexed knowledge, skill discovery, and OpenSpec proposals, specifications, design, tasks, and change history. [Delivery components](../technology/delivery-components.md) |
+| Delivery orchestration skill | Engineers coordinating delivery | Coordinate setup, design, development, verification, and requester handoff according to the [delivery approval rules](../business/index.md#actors-and-delivery-rules). [Orchestration requirements](../../openspec/specs/sdd-delivery-orchestration/spec.md) · [Archived technical design](../../openspec/changes/archive/2026-11-29-add-ai-e2e-skill/tech-design.md) · [Orchestration workflow](../technology/delivery-components.md#delivery-orchestration) |
+| Development skill | Engineers implementing approved changes | Review technical design and affected repositories, implement test-first changes in child worktrees, and capture release and smoke-check evidence from authorized dev or test delivery. [Development requirements](../../openspec/specs/development-delivery/spec.md) · [Archived development change](../../openspec/changes/archive/2026-11-29-add-develop-skill/design.md) |
+| Verification skills | Engineers verifying changes | Draft regression cases, prepare execution after technical design, and capture verdicts and evidence from deterministic testing, comparative evaluation, or both. [Verification requirements](../../openspec/specs/change-verification/spec.md) · [Archived verification change](../../openspec/changes/archive/2026-11-29-add-verification-skills/design.md) · [Verification guide](../technology/verification.md) |
+| Knowledge skill | Engineers maintaining workspace documentation | Check documentation for scope, evidence, and gaps, and apply source-backed improvements on request. [Knowledge skill](../../.agents/skills/knowledge-skill/SKILL.md) |
+| Requester notification skill | Requesters who need to make a delivery decision | Ask for a blocking decision through an authorized, configured external route, with the active task as a fallback. [Notification skill](../../.agents/skills/user-notify-skill/SKILL.md) · [Delivery components](../technology/delivery-components.md) |
 
-An operations skill is planned. Its scope and component-specific test and deployment targets are 待补充.
+## Availability
+
+The table summarizes documented capabilities. Release versions, component-specific test and deployment targets, and interfaces consumed by other systems are 待补充. The operations skill is planned and its scope is 待补充.
+
+See [Business](../business/index.md) for delivery approval rules and [Technology](../technology/index.md) for implementation and engineering guidance.
