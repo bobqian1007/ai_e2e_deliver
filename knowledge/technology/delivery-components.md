@@ -24,6 +24,8 @@ Invoke `run` once to continue through the applicable workflow stages. For change
 
 ## Delivery orchestration
 
+For multiple independently acceptable outcomes or staged releases, use the [program workflow](../../repositories/ai-e2e-skill/references/program.md). Resume from `openspec/programs/<id>/slices.md` in the owning control worktree. Program approval covers the plan. Each slice retains its own change gate. Record shared contracts and cumulative acceptance in `program.md` and approvals in `decisions.md`.
+
 Start with the [AI E2E delivery skill entry point](../../.agents/skills/ai-e2e-skill/SKILL.md). The child package owns `scripts/workspace.py` for workspace discovery and directory initialization, plus setup and handoff instructions in `references/`. Setup resolves the required skills and the local OpenSpec planning root and provisions missing workflow assets while preserving existing files. The orchestrator uses the OpenSpec CLI for artifact dependencies and paths, then delegates implementation and execution to the development and verification skills. [Archived design](../../openspec/changes/archive/2026-11-29-add-ai-e2e-skill/design.md)
 
 The owning change's `delivery.md` records the selected mode and scope. For a normal request, it also records the exact reviewed technical design, test cases, test data, any applicable evaluation plan, and the requester's decision. Normal-mode approval precedes child development worktree creation, implementation, delivery, and test or evaluation execution. Material changes to the approved package require renewed approval. [Orchestration requirements](../../openspec/specs/sdd-delivery-orchestration/spec.md)
