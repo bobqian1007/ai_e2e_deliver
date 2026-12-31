@@ -8,5 +8,5 @@
 - [x] 2.5 Update control knowledge and examples.
 ## 3. Verify
 - [ ] 3.1 Run T1–T6 and record evidence.
-- [ ] 3.2 Compare agent behavior and resolve remaining coverage gaps.
+- [ ] 3.2 Compare agent behavior and resolve remaining coverage gaps (deferred by requester for issue #13).
 - [ ] 3.3 Record integration, handoff and archive when eligible.
