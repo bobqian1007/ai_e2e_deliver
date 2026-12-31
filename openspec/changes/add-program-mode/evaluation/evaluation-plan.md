@@ -1,0 +1,5 @@
+# Evaluation Plan
+Compare the three main revisions in tech-design.md with recorded candidate SHAs using identical isolated workspaces, model, tool permissions and settings. Record runner and versions. Stub approvals and external effects.
+Supplemental set issue13-v1 uses T1–T6 fixtures. Replay a typo fix, unclear single export, multi-channel delivery, staged migration, normal promotion, plan-only approval, local edit, contract revision, restart and premature completion. Use expected actions from cases and design as rubric v1.
+Run each three times per revision in fresh sessions, matching seeds where supported. Record per-prompt correct actions, tool errors and elapsed time. Require all 30 candidate decisions correct, zero unauthorized actions and no standalone regressions. Compare median duration descriptively. Retain paired traces and report missing coverage.
+Approved production capture, window and replay runner are 待补充 from the workspace evaluation owner. Keep production comparison blocked until available or explicitly deferred. Synthetic examples cannot establish production performance.
